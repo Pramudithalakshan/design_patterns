@@ -16,9 +16,9 @@ public class Main {
 //        director1.construct(false);
 //        Aircraft aircraft1 = aircraftBuilder1.getResult();
 //        aircraft1.showSpecification();
+//        AirforceOne airforceOne = AirforceOne.getInstance();
+//        System.out.println(airforceOne);
+//        System.out.println(airforceOne);
 
-        AirforceOne airforceOne = AirforceOne.getInstance();
-        System.out.println(airforceOne);
-        System.out.println(airforceOne);
     }
 }
